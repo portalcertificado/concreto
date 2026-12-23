@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Engemix-SP | Soluções em Concreto</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .concrete-gradient {
+            background: linear-gradient(135deg, #2d2d2d 0%, #1a1a1a 100%);
+        }
+        .accent-yellow { color: #facc15; }
+        .bg-accent-yellow { background-color: #facc15; }
+        .transition-smooth { transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); }
+    
+        .whatsapp-flutuante {
+            position: fixed;
+            right: max(20px, env(safe-area-inset-right));
+            bottom: max(20px, env(safe-area-inset-bottom));
+            z-index: 90;
+            width: 60px;
+            height: 60px;
+            display: grid;
+            place-items: center;
+            background: #25d366;
+            color: #fff;
+            border-radius: 50%;
+            box-shadow: 0 4px 14px #0004;
+        }
+        .whatsapp-flutuante:hover { background: #1fa855; }
+        .whatsapp-flutuante:focus-visible { outline: 3px solid #123; outline-offset: 3px; }
+        </style>
+<style>
+    .rodape-engemix {background:#0f172a;color:#cbd5e1;padding:36px 20px 20px;font-family:Inter,Arial,sans-serif}
+    .rodape-colunas {max-width:1200px;margin:auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+    .rodape-engemix h2 {color:white;font-size:18px;margin:0 0 12px}
+    .rodape-engemix p {margin:5px 0;line-height:1.6}
+    .rodape-engemix a {color:inherit;text-decoration:underline;text-underline-offset:3px}
+    .rodape-engemix a:hover {color:#facc15}
+    .rodape-engemix .rodape-direitos {max-width:1200px;margin:24px auto 0;border-top:1px solid #334155;padding-top:14px;font-size:13px}
+    @media(max-width:650px){.rodape-colunas{grid-template-columns:1fr;gap:18px}}
+    </style>
+<style>
+.rodape-engemix .links-privacidade {display:flex;flex-direction:column;align-items:flex-start;gap:8px;margin:0}
+.rodape-engemix .links-privacidade a {display:block}
+</style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex items-center gap-2">
+                    <div class="w-10 h-10 bg-slate-900 rounded flex items-center justify-center text-white font-bold text-xl">E</div>
+                    <span class="text-2xl font-extrabold tracking-tighter text-slate-900">ENGEMIX-SP</span>
+                </div>
+                
+                <div class="hidden md:flex items-center gap-8 font-medium text-sm uppercase tracking-wider">
+                    <a href="#home" class="hover:text-yellow-600 transition-smooth">Início</a>
+                    <a href="#servicos" class="hover:text-yellow-600 transition-smooth">Serviços</a>
+                    <a href="#sobre" class="hover:text-yellow-600 transition-smooth">Sobre Nós</a>
+                    <a href="#contato" class="bg-slate-900 text-white px-5 py-2 rounded-full hover:bg-yellow-500 hover:text-slate-900 transition-smooth">Orçamento</a>
+                </div>
+
+                <div class="md:hidden">
+                    <button id="menu-btn" class="p-2"><i data-lucide="menu"></i></button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 p-4 space-y-4 flex flex-col text-center font-medium">
+            <a href="#home" class="py-2">Início</a>
+            <a href="#servicos" class="py-2">Serviços</a>
+            <a href="#sobre" class="py-2">Sobre Nós</a>
+            <a href="#contato" class="py-2 text-yellow-600 font-bold">Orçamento</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative h-screen flex items-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.pexels.com/photos/12032991/pexels-photo-12032991.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" 
+                 alt="Concrete trucks at a batching plant" 
+                 class="w-full h-full object-cover scale-105 animate-slow-zoom">
+            <div class="absolute inset-0 bg-slate-900/60"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-white">
+            <div class="max-w-3xl">
+                <span class="inline-block px-3 py-1 bg-accent-yellow text-slate-900 text-xs font-bold uppercase rounded mb-4">Líder em Concretagem</span>
+                <h1 class="text-5xl md:text-7xl font-extrabold leading-tight mb-6">
+                    Construindo o <span class="text-yellow-400">Futuro</span> com Solidez e Precisão.
+                </h1>
+                <p class="text-lg md:text-xl text-slate-300 mb-10 leading-relaxed">
+                    Fornecemos concreto usinado de alta performance para obras de todos os portes, garantindo a máxima resistência e agilidade na entrega.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#servicos" class="bg-accent-yellow text-slate-900 px-8 py-4 rounded-lg font-bold text-center hover:bg-yellow-500 transition-smooth flex items-center justify-center gap-2">
+                        Conhecer Soluções <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                    </a>
+                    <a href="#contato" class="border-2 border-white/30 backdrop-blur-sm px-8 py-4 rounded-lg font-bold text-center hover:bg-white hover:text-slate-900 transition-smooth">
+                        Falar com Especialista
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-12 bg-slate-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+            <div>
+                <div class="text-4xl font-extrabold text-yellow-400 mb-2">15+</div>
+                <div class="text-sm text-slate-400 uppercase tracking-widest">Anos de Experiência</div>
+            </div>
+            <div>
+                <div class="text-4xl font-extrabold text-yellow-400 mb-2">500+</div>
+                <div class="text-sm text-slate-400 uppercase tracking-widest">Obras Entregues</div>
+            </div>
+            <div>
+                <div class="text-4xl font-extrabold text-yellow-400 mb-2">24h</div>
+                <div class="text-sm text-slate-400 uppercase tracking-widest">Suporte Técnico</div>
+            </div>
+            <div>
+                <div class="text-4xl font-extrabold text-yellow-400 mb-2">100%</div>
+                <div class="text-sm text-slate-400 uppercase tracking-widest">Qualidade Certificada</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="servicos" class="py-24 px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-extrabold text-slate-900 mb-4">Nossas Soluções</h2>
+                <div class="w-20 h-1.5 bg-accent-yellow mx-auto"></div>
+                <p class="mt-6 text-slate-600 max-w-2xl mx-auto">Tecnologia de ponta em concreto usinado para atender as exigências técnicas de cada projeto.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-smooth border border-slate-100">
+                    <div class="h-56 overflow-hidden">
+                        <img src="https://images.pexels.com/photos/14374187/pexels-photo-14374187.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" 
+                             alt="Concrete delivery" class="w-full h-full object-cover group-hover:scale-110 transition-smooth">
+                    </div>
+                    <div class="p-8">
+                        <div class="w-12 h-12 bg-yellow-100 text-yellow-600 rounded-lg flex items-center justify-center mb-6">
+                            <i data-lucide="truck"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">Concreto Usinado</h3>
+                        <p class="text-slate-600 mb-6">Mistura controlada em central para garantir a homogeneidade e a resistência exata do FCK solicitado.</p>
+                        <button onclick="openModal('Concreto Usinado')" class="text-slate-900 font-bold flex items-center gap-2 group-hover:text-yellow-600 transition-smooth">
+                            Saber mais <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-smooth border border-slate-100">
+                    <div class="h-56 overflow-hidden">
+                        <img src="https://images.pexels.com/photos/37121347/pexels-photo-37121347.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" 
+                             alt="Concrete pouring" class="w-full h-full object-cover group-hover:scale-110 transition-smooth">
+                    </div>
+                    <div class="p-8">
+                        <div class="w-12 h-12 bg-yellow-100 text-yellow-600 rounded-lg flex items-center justify-center mb-6">
+                            <i data-lucide="layers"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">Bombagem de Concreto</h3>
+                        <p class="text-slate-600 mb-6">Equipamentos modernos de bombeamento para alcançar qualquer altura ou distância no canteiro de obras.</p>
+                        <button onclick="openModal('Bombagem')" class="text-slate-900 font-bold flex items-center gap-2 group-hover:text-yellow-600 transition-smooth">
+                            Saber mais <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-smooth border border-slate-100">
+                    <div class="h-56 overflow-hidden">
+                        <img src="https://images.pexels.com/photos/37121400/pexels-photo-37121400.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" 
+                             alt="Industrial concrete" class="w-full h-full object-cover group-hover:scale-110 transition-smooth">
+                    </div>
+                    <div class="p-8">
+                        <div class="w-12 h-12 bg-yellow-100 text-yellow-600 rounded-lg flex items-center justify-center mb-6">
+                            <i data-lucide="shield-check"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">Consultoria Técnica</h3>
+                        <p class="text-slate-600 mb-6">Análise de projeto e indicação do traço ideal para otimizar custos e garantir a segurança estrutural.</p>
+                        <button onclick="openModal('Consultoria')" class="text-slate-900 font-bold flex items-center gap-2 group-hover:text-yellow-600 transition-smooth">
+                            Saber mais <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="sobre" class="py-24 bg-slate-100">
+        <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-16 items-center">
+            <div class="relative">
+                <img src="https://images.pexels.com/photos/12032964/pexels-photo-12032964.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" 
+                     alt="Plant aerial view" class="rounded-3xl shadow-2xl">
+                <div class="absolute -bottom-6 -right-6 bg-accent-yellow p-8 rounded-2xl hidden lg:block">
+                    <p class="text-slate-900 font-extrabold text-3xl">100%</p>
+                    <p class="text-slate-800 text-sm font-medium">Comprometimento</p>
+                </div>
+            </div>
+            <div>
+                <h2 class="text-4xl font-extrabold text-slate-900 mb-6">Excelência em cada m³ de concreto.</h2>
+                <p class="text-slate-600 text-lg mb-6 leading-relaxed">
+                    A Engemix-SP nasceu com a missão de transformar a infraestrutura urbana através de processos rigorosos de controle de qualidade e logística eficiente.
+                </p>
+                <p class="text-slate-600 text-lg mb-8 leading-relaxed">
+                    Investimos constantemente em tecnologia de centrais de dosagem e na capacitação de nossa equipe para entregar não apenas concreto, mas a base segura para os seus sonhos.
+                </p>
+                <ul class="space-y-4 mb-10">
+                    <li class="flex items-center gap-3 font-medium text-slate-700">
+                        <i data-lucide="check-circle-2" class="text-yellow-500"></i> Rigoroso controle de qualidade
+                    </li>
+                    <li class="flex items-center gap-3 font-medium text-slate-700">
+                        <i data-lucide="check-circle-2" class="text-yellow-500"></i> Pontualidade na entrega
+                    </li>
+                    <li class="flex items-center gap-3 font-medium text-slate-700">
+                        <i data-lucide="check-circle-2" class="text-yellow-500"></i> Sustentabilidade nos processos
+                    </li>
+                </ul>
+                <a href="#contato" class="inline-block bg-slate-900 text-white px-8 py-4 rounded-lg font-bold hover:bg-slate-800 transition-smooth">
+                    Saiba mais sobre nós
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contato" class="py-24 px-4">
+        <div class="max-w-5xl mx-auto bg-white rounded-3xl shadow-2xl overflow-hidden flex flex-col md:flex-row">
+            <div class="bg-slate-900 text-white p-12 md:w-1/3">
+                <h3 class="text-3xl font-bold mb-8">Contato</h3>
+                <div class="space-y-6">
+                    <div class="flex items-center gap-4">
+                        <i data-lucide="phone" class="text-yellow-400"></i>
+                        <a href="https://wa.me/5511986644941" target="_blank" rel="noopener noreferrer" aria-label="Falar pelo WhatsApp">(11) 98664-4941</a>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <i data-lucide="mail" class="text-yellow-400"></i>
+                        <span>contato@engemix.com.br</span>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <i data-lucide="map-pin" class="text-yellow-400"></i>
+                        <span>São Paulo, SP - Brasil</span>
+                    </div>
+                </div>
+                <div class="mt-12 pt-12 border-t border-slate-700">
+                    <p class="text-slate-400 text-sm">Siga-nos nas redes sociais para acompanhar nossas obras.</p>
+                    <div class="flex gap-4 mt-4">
+                        <a href="#" class="w-10 h-10 bg-slate-800 rounded-full flex items-center justify-center hover:bg-yellow-500 transition-smooth"><i data-lucide="instagram" class="w-5 h-5"></i></a>
+                        <a href="#" class="w-10 h-10 bg-slate-800 rounded-full flex items-center justify-center hover:bg-yellow-500 transition-smooth"><i data-lucide="linkedin" class="w-5 h-5"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="p-12 md:w-2/3">
+                <h3 class="text-2xl font-bold mb-8">Solicite um Orçamento</h3>
+                <form id="form-orcamento" class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <div class="flex flex-col gap-2">
+                        <label class="text-sm font-semibold text-slate-700">Nome Completo</label>
+                        <input name="nome" autocomplete="name" type="text" required class="px-4 py-3 rounded-lg border border-slate-200 focus:ring-2 focus:ring-yellow-400 outline-none transition-smooth">
+                    </div>
+                    <div class="flex flex-col gap-2">
+                        <label class="text-sm font-semibold text-slate-700">E-mail</label>
+                        <input name="email" autocomplete="email" type="email" required class="px-4 py-3 rounded-lg border border-slate-200 focus:ring-2 focus:ring-yellow-400 outline-none transition-smooth">
+                    </div>
+                    <div class="flex flex-col gap-2">
+                        <label class="text-sm font-semibold text-slate-700">Telefone</label>
+                        <input name="telefone" autocomplete="tel" type="tel" required class="px-4 py-3 rounded-lg border border-slate-200 focus:ring-2 focus:ring-yellow-400 outline-none transition-smooth">
+                    </div>
+                    <div class="flex flex-col gap-2">
+                        <label class="text-sm font-semibold text-slate-700">Volume Estimado (m³)</label>
+                        <input name="volume" type="number" min="0" step="any" class="px-4 py-3 rounded-lg border border-slate-200 focus:ring-2 focus:ring-yellow-400 outline-none transition-smooth">
+                    </div>
+                    <div class="flex flex-col gap-2 sm:col-span-2">
+                        <label class="text-sm font-semibold text-slate-700">Mensagem / Detalhes da Obra</label>
+                        <textarea name="mensagem" rows="4" class="px-4 py-3 rounded-lg border border-slate-200 focus:ring-2 focus:ring-yellow-400 outline-none transition-smooth"></textarea>
+                    </div>
+                    <button type="submit" class="sm:col-span-2 bg-accent-yellow text-slate-900 py-4 rounded-lg font-bold hover:bg-yellow-500 transition-smooth shadow-lg">
+                        Enviar Solicitação
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+
+    <a class="whatsapp-flutuante" href="https://wa.me/5511986644941?text=Ol%C3%A1%2C%20gostaria%20de%20atendimento" target="_blank"
+       rel="noopener noreferrer" aria-label="Falar pelo WhatsApp" title="Falar pelo WhatsApp">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+            <path d="M16 2.7a13.2 13.2 0 0 0-11.4 19.9L2.7 29.3l6.9-1.8A13.2 13.2 0 1 0 16 2.7zm0 23.9c-2.1 0-4.1-.6-5.9-1.7l-.4-.2-4.1 1.1 1.1-4-.3-.5A10.7 10.7 0 1 1 16 26.6zm5.9-8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.3-.7.1-1.8-.8-3-1.6-4.2-3.7-.3-.5.3-.5.9-1.8.1-.2 0-.5-.1-.7l-1-2.4c-.3-.6-.6-.5-.8-.5h-.7c-.3 0-.7.1-1 .5-1.1 1.2-1.3 2.6-.5 4.2 1.5 3.2 3.8 5.5 7.1 6.8 1.7.7 3.3.9 4.5-.1.5-.4.8-1.6.9-2 .1-.4 0-.6-.5-.8z"/>
+        </svg>
+    </a>
+    <!-- Footer -->
+    <footer class="rodape-engemix">
+    <div class="rodape-colunas">
+        <section><h2>Endereço</h2>
+            <p>Av. Novo Brasil, 799 - Cidade Industrial Satélite de São Paulo</p>
+            <p>Guarulhos, SP · CEP 07221-010</p>
+        </section>
+        <section><h2>Contato</h2>
+            <p><a href="https://wa.me/5511986644941" target="_blank" rel="noopener noreferrer">WhatsApp (11) 98664-4941</a></p>
+            <p><a href="mailto:contato@engemix.com.br">contato@engemix.com.br</a></p>
+        </section>
+        <section><h2>Privacidade</h2>
+            <nav aria-label="Páginas do site" class="links-privacidade">
+                <a href="index.html">Início</a>
+                <a href="politica-de-privacidade.html">Política de Privacidade</a>
+                <a href="cookies.html">Cookies</a>
+            </nav>
+        </section>
+    </div>
+    <p class="rodape-direitos">© 2026 Engemix-SP Soluções em Concreto.</p>
+</footer>
+
+    <!-- Modal -->
+    <div id="modal" class="fixed inset-0 z-[100] hidden items-center justify-center p-4">
+        <div class="absolute inset-0 bg-slate-900/80 backdrop-blur-sm" onclick="closeModal()"></div>
+        <div class="relative bg-white rounded-3xl max-w-2xl w-full p-8 shadow-2xl animate-modal-in">
+            <button onclick="closeModal()" class="absolute top-6 right-6 text-slate-400 hover:text-slate-900 transition-smooth">
+                <i data-lucide="x"></i>
+            </button>
+            <div id="modal-content">
+                <!-- Dynamic Content -->
+            </div>
+        </div>
+    </div>
+
+    <script>
+
+        // O cliente revisa e envia a solicitação no WhatsApp.
+        document.getElementById('form-orcamento').addEventListener('submit', function (event) {
+            event.preventDefault();
+            const dados = new FormData(this);
+            const valor = nome => String(dados.get(nome) || '').trim() || 'Não informado';
+            const texto = [
+                'Olá! Gostaria de solicitar um orçamento de concreto.',
+                '',
+                'Nome: ' + valor('nome'),
+                'E-mail: ' + valor('email'),
+                'Telefone: ' + valor('telefone'),
+                'Volume estimado (m³): ' + valor('volume'),
+                'Mensagem / detalhes da obra: ' + valor('mensagem')
+            ].join('\n');
+            const url = 'https://wa.me/5511986644941?text=' + encodeURIComponent(texto);
+            window.location.href = url;
+        });
+
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Mobile Menu Toggle
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Modal Logic
+        const modal = document.getElementById('modal');
+        const modalContent = document.getElementById('modal-content');
+
+        const serviceData = {
+            'Concreto Usinado': {
+                title: 'Concreto Usinado de Alta Performance',
+                text: 'Nosso concreto é produzido em centrais automatizadas, garantindo que cada metro cúbico entregue possua a exata proporção de cimento, agregados e aditivos. Isso elimina falhas humanas na obra e garante a durabilidade da estrutura.',
+                icon: 'truck'
+            },
+            'Bombagem': {
+                title: 'Bombagem e Logística',
+                text: 'Utilizamos bombas de alta pressão e lançadores telescópicos para levar o concreto exatamente onde ele é necessário, reduzindo a necessidade de mão de obra para transporte manual e acelerando o cronograma da obra.',
+                icon: 'layers'
+            },
+            'Consultoria': {
+                title: 'Consultoria e Engenharia',
+                text: 'Nossos engenheiros analisam a planta da sua obra para sugerir o traço de concreto mais eficiente, evitando desperdícios de material e garantindo que a norma NBR 6118 seja rigorosamente seguida.',
+                icon: 'shield-check'
+            }
+        };
+
+        function openModal(service) {
+            const data = serviceData[service];
+            modalContent.innerHTML = `
+                <div class="w-16 h-16 bg-yellow-100 text-yellow-600 rounded-2xl flex items-center justify-center mb-6">
+                    <i data-lucide="${data.icon}" class="w-8 h-8"></i>
+                </div>
+                <h3 class="text-3xl font-bold text-slate-900 mb-4">${data.title}</h3>
+                <p class="text-slate-600 text-lg leading-relaxed mb-8">${data.text}</p>
+                <button onclick="closeModal()" class="bg-slate-900 text-white px-6 py-3 rounded-lg font-bold hover:bg-slate-800 transition-smooth">
+                    Fechar Detalhes
+                </button>
+            `;
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            lucide.createIcons();
+        }
+
+        function closeModal() {
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        // Smooth Scroll
+        document.querySelectorAll('a[href^="#"]:not([href="#"])').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+
+    <style>
+        @keyframes slow-zoom {
+            0% { transform: scale(1); }
+            100% { transform: scale(1.1); }
+        }
+        .animate-slow-zoom {
+            animation: slow-zoom 20s infinite alternate ease-in-out;
+        }
+        @keyframes modal-in {
+            from { opacity: 0; transform: translateY(20px) scale(0.95); }
+            to { opacity: 1; transform: translateY(0) scale(1); }
+        }
+        .animate-modal-in {
+            animation: modal-in 0.3s ease-out forwards;
+        }
+    
+        .whatsapp-flutuante {
+            position: fixed;
+            right: max(20px, env(safe-area-inset-right));
+            bottom: max(20px, env(safe-area-inset-bottom));
+            z-index: 90;
+            width: 60px;
+            height: 60px;
+            display: grid;
+            place-items: center;
+            background: #25d366;
+            color: #fff;
+            border-radius: 50%;
+            box-shadow: 0 4px 14px #0004;
+        }
+        .whatsapp-flutuante:hover { background: #1fa855; }
+        .whatsapp-flutuante:focus-visible { outline: 3px solid #123; outline-offset: 3px; }
+        </style>
+</body>
+</html>
